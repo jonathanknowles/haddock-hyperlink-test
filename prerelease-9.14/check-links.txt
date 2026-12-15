@@ -1,4 +1,4 @@
-Run date:     2026-12-14T20:04:31Z
+Run date:     2026-12-15T23:15:45Z
 GHC 9.14.1.20260916, Haddock 2.33.0:
   foo               Demo-ModuleA.html#v:foo   ✅ pass
   Demo.ModuleB.bar  Demo-ModuleB.html#v:bar   ✅ pass
