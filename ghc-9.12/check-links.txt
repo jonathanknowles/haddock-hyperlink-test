@@ -1,4 +1,4 @@
-GHC 9.12.4, Haddock 2.32.0:
+GHC 9.12.5, Haddock 2.32.0:
   foo               Demo-ModuleA.html#v:foo   ✅ pass
   Demo.ModuleB.bar  Demo-ModuleB.html#v:bar   ✅ pass
   C.baz             C.html#v:baz              ❌ fail (no such page)
