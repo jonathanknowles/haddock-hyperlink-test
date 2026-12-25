@@ -1,8 +1,0 @@
-Run date:     2026-12-24T10:30:04Z
-GHC 10.1.20261117, Haddock 2.30.0:
-  foo               Demo-ModuleA.html#v:foo   ✅ pass
-  Demo.ModuleB.bar  Demo-ModuleB.html#v:bar   ✅ pass
-  C.baz             C.html#v:baz              ❌ fail (no such page)
-  Demo.ModuleD.qux  Demo-ModuleD.html#v:qux   ✅ pass
-  quux              Demo-ModuleF.html#v:quux  ❌ fail (wrong page)
-  Demo.ModuleF.quux Demo-ModuleF.html#v:quux  ✅ pass
